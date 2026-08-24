@@ -1,0 +1,11 @@
+helm install -f values/redis-values.yaml rediscart ~/Downloads/k8s\ files/online-shop-microservices/charts/redis/
+helm install -f values/email-service-values.yaml emailservice ~/Downloads/k8s\ files/online-shop-microservices/charts/microservice/
+helm install -f values/cart-service-values.yaml cartservice ~/Downloads/k8s\ files/online-shop-microservices/charts/microservice/
+helm install -f values/currency-service-values.yaml currencyservice ~/Downloads/k8s\ files/online-shop-microservices/charts/microservice/
+helm install -f values/payment-service-values.yaml paymentservice ~/Downloads/k8s\ files/online-shop-microservices/charts/microservice/
+helm install -f values/recommendation-service-values.yaml recommendationservice ~/Downloads/k8s\ files/online-shop-microservices/charts/microservice/
+helm install -f values/productcatalog-service-values.yaml productcatalogservice ~/Downloads/k8s\ files/online-shop-microservices/charts/microservice/
+helm install -f values/shipping-service-values.yaml shippingservice ~/Downloads/k8s\ files/online-shop-microservices/charts/microservice/
+helm install -f values/ad-service-values.yaml adservice ~/Downloads/k8s\ files/online-shop-microservices/charts/microservice/
+helm install -f values/checkout-service-values.yaml checkoutservice ~/Downloads/k8s\ files/online-shop-microservices/charts/microservice/
+helm install -f values/frontend-values.yaml frontend ~/Downloads/k8s\ files/online-shop-microservices/charts/microservice/

@@ -1,0 +1,5 @@
+appName: redis-cart
+autoscaling:          # we did not use (appReplicas:2), because [autoscaling.enabled: true] is set in "values.yaml", Kubernetes ignores the fixed appReplicas value because the HPA dynamically manages replicas.
+  enabled: true
+  minReplicas: 1
+  maxReplicas: 2

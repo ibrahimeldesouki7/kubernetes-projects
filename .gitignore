@@ -1,0 +1,70 @@
+# Kubernetes / Helm / Helmfile
+.kube/
+**/.kube/
+kubeconfig
+kubeconfig.yaml
+kubeconfig.yml
+*.kubeconfig
+.helm/
+charts/**/charts/
+*.tgz
+Chart.lock
+
+# Registry credentials and Docker config (never commit)
+**/.dockerconfigjson
+**/.dockerconfig.json
+*.dockerconfigjson
+*.dockerconfig.json
+dockerconfig.json
+*dockerconfig*
+
+# Local / dumped secrets (keep demo YAML that is intentionally in-repo)
+*.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Node.js / Java / Go / Python build artifacts (microservices-demo)
+node_modules/
+**/node_modules/
+.gradle/
+**/.gradle/
+build/
+**/build/
+target/
+**/target/
+*.class
+__pycache__/
+*.pyc
+.venv/
+venv/
+vendor/
+bin/
+*.exe
+
+# Logs and temp
+*.log
+logs/
+tmp/
+tmp.yaml
+
+# Editors
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.code-workspace
+*~
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
